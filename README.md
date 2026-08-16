@@ -19,6 +19,10 @@ macOS VideoToolbox
       ▼
 Flutter Texture
 ```
+## Demo
+
+https://github.com/user-attachments/assets/d54d2d16-a5a7-448f-9a86-d61e0487e3f2
+
 ## Platform support
 
 | Platform | Status |
