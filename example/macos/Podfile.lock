@@ -1,0 +1,22 @@
+PODS:
+  - FlutterMacOS (1.0.0)
+  - scrcpy_video_view (0.1.0):
+    - FlutterMacOS
+
+DEPENDENCIES:
+  - FlutterMacOS (from `Flutter/ephemeral`)
+  - scrcpy_video_view (from `Flutter/ephemeral/.symlinks/plugins/scrcpy_video_view/macos`)
+
+EXTERNAL SOURCES:
+  FlutterMacOS:
+    :path: Flutter/ephemeral
+  scrcpy_video_view:
+    :path: Flutter/ephemeral/.symlinks/plugins/scrcpy_video_view/macos
+
+SPEC CHECKSUMS:
+  FlutterMacOS: d0db08ddef1a9af05a5ec4b724367152bb0500b1
+  scrcpy_video_view: c51d0f23139bb2f93d486137e38171e3c0b68247
+
+PODFILE CHECKSUM: 54d867c82ac51cbd61b565781b9fada492027009
+
+COCOAPODS: 1.15.2

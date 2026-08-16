@@ -1,0 +1,75 @@
+name: Bug report
+description: Report a crash, streaming failure, or scrcpy compatibility problem.
+title: "[Bug]: "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a problem. Remove device serials and other sensitive values from logs before submitting.
+
+  - type: input
+    id: plugin-version
+    attributes:
+      label: scrcpy_video version
+      placeholder: 0.1.0
+    validations:
+      required: true
+
+  - type: input
+    id: scrcpy-version
+    attributes:
+      label: scrcpy version
+      description: Output of `scrcpy --version`.
+    validations:
+      required: true
+
+  - type: input
+    id: flutter-version
+    attributes:
+      label: Flutter version
+      description: Output of `flutter --version`.
+    validations:
+      required: true
+
+  - type: input
+    id: platforms
+    attributes:
+      label: macOS, Android, and device versions
+      placeholder: macOS 15.x, Android 16, Pixel 9
+    validations:
+      required: true
+
+  - type: input
+    id: error-code
+    attributes:
+      label: scrcpy_video_view error code
+      description: The value of `controller.error?.code.name`, when available.
+      placeholder: unsupportedScrcpyProtocol
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Include clear reproduction steps and the expected behavior.
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Controller logs
+      description: Paste `controller.logs` after removing sensitive information.
+      render: text
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: I searched existing issues for this problem.
+          required: true
+        - label: I removed device serials and other sensitive information.
+          required: true

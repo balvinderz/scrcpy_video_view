@@ -1,0 +1,33 @@
+name: scrcpy_video_view
+description: Low-latency Android screen streaming into Flutter textures using scrcpy and VideoToolbox on macOS.
+version: 0.0.1
+homepage: https://github.com/balvinderz/scrcpy_video_view
+repository: https://github.com/balvinderz/scrcpy_video_view
+issue_tracker: https://github.com/balvinderz/scrcpy_video_view/issues
+
+topics:
+  - scrcpy
+  - android
+  - video
+  - streaming
+  - macos
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+  flutter: '>=3.19.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  plugin_platform_interface: ^2.1.8
+
+dev_dependencies:
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  plugin:
+    platforms:
+      macos:
+        pluginClass: ScrcpyVideoViewPlugin
